@@ -15,7 +15,7 @@
 	branch = main
 [submodule "workload-builder"]
 	path = workload-builder
-	url = https://github.com/OpenXiangShan/workload-builder.git
+	url = git@github.com:yangyue2001/workload-builder.git
 [submodule "Bin2ddr"]
 	path = Bin2ddr
 	url = https://github.com/xiaokamikami/Bin2ddr
